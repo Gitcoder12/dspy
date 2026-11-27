@@ -92,3 +92,9 @@ If you use DSPy or DSP in a research paper, please cite our work as follows:
 - Building a sentiment classifier with a declarative language-model program
 - Optimizing prompts and demonstrations against a validation set
 - Composing retrieval and generation in a multi-stage RAG pipeline
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
